@@ -586,5 +586,10 @@ void loop()
 ### Circuito final
 ![s3](https://user-images.githubusercontent.com/75091603/198690601-a9c8635d-28a9-47ed-9a75-8929d36222ea.jpg)
 
+### MIT App Inventor
+![s4](https://user-images.githubusercontent.com/75091603/198692248-893a9451-ac6c-471c-88e5-3fdb79fe9ac0.jpg)
+
+### Codigo Aplicación MIT App Inventor 
+![s5](https://user-images.githubusercontent.com/75091603/198692251-f398e668-d3e4-40f0-b863-5928ecd5ef37.jpg)
 
 
