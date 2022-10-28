@@ -576,7 +576,7 @@ void loop()
     }
 }
 ```
-##Resultados
+## Resultados
 ### Base de datos creada en FireBase
 ![s1](https://user-images.githubusercontent.com/75091603/198688479-b688bfc3-adbb-46a5-b626-991c968a9483.jpg)
 
