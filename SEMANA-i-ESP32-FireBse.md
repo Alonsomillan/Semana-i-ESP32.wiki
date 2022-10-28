@@ -1,9 +1,9 @@
 # SEMANA i ESP32 FireBse
 
-### Como proyecto de semana i realizamos un proyecto en el que implementamos diversas herramientas de IoT tales como: una base de datos de FireBase, la cual podemos modificar mediante una aplicación creada en MIT App Inventor en la que podemos visualizar los datos adquiridos por los sensores y procesados mediante la ESP32 que se envían a la nube, gracias a su capacidad de conectarse a la red, mediante la aplicación, también, podemos modificar los valores de PWM y Digito, los cuales dependiendo de su valor cambian el duty cycle en el que se prende un led y el número en hexadecimal que se presenta en el display de 7 segmentos.
+Como proyecto de semana i realizamos un proyecto en el que implementamos diversas herramientas de IoT tales como: una base de datos de FireBase, la cual podemos modificar mediante una aplicación creada en MIT App Inventor en la que podemos visualizar los datos adquiridos por los sensores y procesados mediante la ESP32 que se envían a la nube, gracias a su capacidad de conectarse a la red, mediante la aplicación, también, podemos modificar los valores de PWM y Digito, los cuales dependiendo de su valor cambian el duty cycle en el que se prende un led y el número en hexadecimal que se presenta en el display de 7 segmentos.
 
-
-### Definimos las constantes necesarias e incluimos las librerías necesarias
+## Descripción de código 
+Definimos las constantes necesarias e incluimos las librerías necesarias
 ```python
 /***FIREBASE DATABASE***/
 #include <esp_wpa2.h>
@@ -37,7 +37,7 @@ const char* ssid = "Tec";
 #define DHTTYPE DHT11   // DHT 11
 ```
 
-### Definimos las variables de la base de datos y sensores
+Definimos las variables de la base de datos y sensores
 ```python
 //Define Firebase Data object
 FirebaseData fbdo;
@@ -50,7 +50,7 @@ float t = 0;
 float f = 0;
 ```
 
-### Función del sensor DHT11
+Función del sensor DHT11
 
 ```python
 void dht11_sensor()
@@ -93,7 +93,7 @@ void dht11_sensor()
 }
 ```
 
-### Función del sensor de distancia ultrasonico HC-SR04
+Función del sensor de distancia ultrasonico HC-SR04
 ```python
 const int trigPin = 26;
 const int echoPin = 27;
@@ -136,7 +136,7 @@ void sensor_ultrasonico()
     delay(1000);
 }
 ```
-### Función del Sensor de presencia PIR
+Función del Sensor de presencia PIR
 ```python
 const int PIN_TO_SENSOR = 32; // GIOP32 pin connected to OUTPUT pin of sensor
 int pinStateCurrent   = LOW;  // current state of pin
@@ -166,7 +166,7 @@ void sensor_pir()
     }
 }
 ```
-### Función del PWM LED
+Función del PWM LED
 ```python
 // the number of the LED pin
 const int ledPin = 25; // 25 corresponds to GPIO25 se cambió a GPIO15
@@ -197,7 +197,7 @@ void pwm_led()
     }
 }
 ```
-### Función del Seven Segment Display de catodo comun
+Función del Seven Segment Display de catodo comun
 ```python
 //se demuestra el manejo del display de siete segmentos
 
@@ -297,7 +297,7 @@ void seven_segment_display_catodo_comun()
     else contador = 0;
 }
 ```
-### Función del sensor integrado Touch Sensor
+Función del sensor integrado Touch Sensor
 ```python
 // set pin numbers
 const int touchPin = 14; 
@@ -333,14 +333,14 @@ void touch_sensor()
   delay(15);
 }
 ```
-### Definimos varibales de la base de datos FireBase
+Definimos varibales de la base de datos FireBase
 ```python
 unsigned long sendDataPrevMillis = 0;
 int count = 0;
 bool signupOK = false;
 //bool boolValue;
 ```
-### Iniciamos el setup en la que definimos el baud rate y la asignación I/O pin para cada sensor
+Iniciamos el setup en la que definimos el baud rate y la asignación I/O pin para cada sensor
 ```python
   //Serial begin
   Serial.begin(115200);
@@ -420,7 +420,7 @@ bool signupOK = false;
 
 }
 ```
-### Iniciamos el loop en el que llamamos a todas las funciones y se mandan las datos adquiridos a la base de datos y de la base de datos al circuito
+Iniciamos el loop en el que llamamos a todas las funciones y se mandan las datos adquiridos a la base de datos y de la base de datos al circuito
 ```python
 void loop() 
 {  
@@ -577,19 +577,19 @@ void loop()
 }
 ```
 ## Resultados
-### Base de datos creada en FireBase
+Base de datos creada en FireBase
 ![s1](https://user-images.githubusercontent.com/75091603/198688479-b688bfc3-adbb-46a5-b626-991c968a9483.jpg)
 
-### Aplicación creada en MIT App Inventor en la cual podemos observar los datos muestrados por los sensores y podemos modificar el PWM y el digito mostrado en 7 segment display.
+Aplicación creada en MIT App Inventor en la cual podemos observar los datos muestrados por los sensores y podemos modificar el PWM y el digito mostrado en 7 segment display.
 ![s2](https://user-images.githubusercontent.com/75091603/198688483-88bc3ca1-2850-47c8-94a6-5bbae6dababa.jpg)
 
-### Circuito final
+Circuito final
 ![s3](https://user-images.githubusercontent.com/75091603/198690601-a9c8635d-28a9-47ed-9a75-8929d36222ea.jpg)
 
-### MIT App Inventor
+MIT App Inventor
 ![s4](https://user-images.githubusercontent.com/75091603/198692248-893a9451-ac6c-471c-88e5-3fdb79fe9ac0.jpg)
 
-### Codigo Aplicación MIT App Inventor 
+Codigo Aplicación MIT App Inventor 
 ![s5](https://user-images.githubusercontent.com/75091603/198692251-f398e668-d3e4-40f0-b863-5928ecd5ef37.jpg)
 
 
