@@ -197,7 +197,7 @@ void pwm_led()
     }
 }
 ```
-### Función del Seven Segment Display
+### Función del Seven Segment Display de catodo comun
 ```python
 //se demuestra el manejo del display de siete segmentos
 
