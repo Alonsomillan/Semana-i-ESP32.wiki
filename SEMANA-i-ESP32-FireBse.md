@@ -340,7 +340,7 @@ int count = 0;
 bool signupOK = false;
 //bool boolValue;
 ```
-### Iniciamos el setup en la que definimos el baud rate y la asignación de pin para cada sensor
+### Iniciamos el setup en la que definimos el baud rate y la asignación I/O pin para cada sensor
 ```python
   //Serial begin
   Serial.begin(115200);
