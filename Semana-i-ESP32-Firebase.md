@@ -1,6 +1,6 @@
-# SEMANA i ESP32 FireBse
+# Semana i ESP32 Firebase
 
-Como proyecto de semana i realizamos un proyecto en el que implementamos diversas herramientas de IoT tales como: una base de datos de FireBase, la cual podemos modificar mediante una aplicación creada en MIT App Inventor en la que podemos visualizar los datos adquiridos por los sensores y procesados mediante la ESP32 que se envían a la nube, gracias a su capacidad de conectarse a la red, mediante la aplicación, también, podemos modificar los valores de PWM y Digito, los cuales dependiendo de su valor cambian el duty cycle en el que se prende un led y el número en hexadecimal que se presenta en el display de 7 segmentos.
+Como proyecto de semana i realizamos un proyecto en el que implementamos diversas herramientas de IoT tales como: una base de datos de Firebase, la cual podemos modificar mediante una aplicación creada en MIT App Inventor en la que podemos visualizar los datos adquiridos por los sensores y procesados mediante la ESP32 que se envían a la nube, gracias a su capacidad de conectarse a la red, mediante la aplicación, también, podemos modificar los valores de PWM y Digito, los cuales dependiendo de su valor cambian el duty cycle en el que se prende un led y el número en hexadecimal que se presenta en el display de 7 segmentos.
 
 ## Descripción de código 
 Definimos las constantes necesarias e incluimos las librerías necesarias
