@@ -576,6 +576,12 @@ void loop()
     }
 }
 ```
+##Resultados
+### Base de datos creada en FireBase
+![s1](https://user-images.githubusercontent.com/75091603/198688479-b688bfc3-adbb-46a5-b626-991c968a9483.jpg)
+
+### Aplicación creada en MIT App Inventor en la cual podemos observar los datos muestrados por los sensores y podemos modificar el PWM y el digito mostrado en 7 segment display.
+![s2](https://user-images.githubusercontent.com/75091603/198688483-88bc3ca1-2850-47c8-94a6-5bbae6dababa.jpg)
 
 
 
