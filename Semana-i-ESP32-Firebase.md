@@ -576,6 +576,9 @@ void loop()
     }
 }
 ```
+## Diagrama de conexiones
+![Diagrama](https://user-images.githubusercontent.com/75114333/198704208-74b2fd3d-3a13-4d41-85da-04f1cb0baaf2.jpg)
+
 ## Resultados
 Base de datos creada en FireBase
 ![s1](https://user-images.githubusercontent.com/75091603/198688479-b688bfc3-adbb-46a5-b626-991c968a9483.jpg)
