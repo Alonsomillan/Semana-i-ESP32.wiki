@@ -93,7 +93,7 @@ void dht11_sensor()
 }
 ```
 
-### Función del sensor de distancia ultrasonico
+### Función del sensor de distancia ultrasonico HC-SR04
 ```python
 const int trigPin = 26;
 const int echoPin = 27;
