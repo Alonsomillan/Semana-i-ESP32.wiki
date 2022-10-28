@@ -583,5 +583,8 @@ void loop()
 ### Aplicación creada en MIT App Inventor en la cual podemos observar los datos muestrados por los sensores y podemos modificar el PWM y el digito mostrado en 7 segment display.
 ![s2](https://user-images.githubusercontent.com/75091603/198688483-88bc3ca1-2850-47c8-94a6-5bbae6dababa.jpg)
 
+### Circuito final
+![s3](https://user-images.githubusercontent.com/75091603/198690601-a9c8635d-28a9-47ed-9a75-8929d36222ea.jpg)
+
 
 
